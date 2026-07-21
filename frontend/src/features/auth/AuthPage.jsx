@@ -210,7 +210,7 @@ export default function AuthPage() {
     if (user) {
 
       navigate(
-        '/dashboard'
+        user.role === 'admin' ? '/admin' : '/dashboard'
       );
 
     }

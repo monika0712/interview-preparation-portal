@@ -1,6 +1,14 @@
 import React, { useEffect, useState } from 'react';
 import axiosInstance from '../../api/axiosInstance';
 import { FiTrash2 } from 'react-icons/fi';
+import { colorForLabel } from '../questions/badgeColors';
+import styles from './AdminPanel.module.css';
+
+const difficultyClass = {
+  Easy: styles.easy,
+  Medium: styles.medium,
+  Hard: styles.hard,
+};
 
 export default function AdminPanel() {
   const [tab, setTab] = useState('users');
@@ -47,18 +55,32 @@ export default function AdminPanel() {
 
   const tabBtn = (key, label) => (
     <button
-      className="btn"
-      style={tab === key ? {} : { background: 'transparent', color: 'var(--primary)', border: '1px solid var(--primary)' }}
+      className={`${styles.tabBtn} ${tab === key ? styles.tabBtnActive : ''}`}
       onClick={() => setTab(key)}
     >
       {label}
     </button>
   );
 
+  const initials = (name = '') =>
+    name
+      .split(' ')
+      .map((p) => p[0])
+      .slice(0, 2)
+      .join('')
+      .toUpperCase();
+
   return (
     <div className="page-container">
-      <h1>Admin Panel</h1>
-      <div style={{ display: 'flex', gap: 10, marginBottom: 20 }}>
+      <div className={styles.header}>
+        <h1>Admin Panel</h1>
+        {tab === 'users' && !isLoading && <span className={styles.count}>{users.length} users</span>}
+        {tab === 'questions' && !isLoading && (
+          <span className={styles.count}>{questions.length} questions</span>
+        )}
+      </div>
+
+      <div className={styles.tabs}>
         {tabBtn('users', 'Manage Users')}
         {tabBtn('questions', 'Manage Questions')}
       </div>
@@ -66,56 +88,93 @@ export default function AdminPanel() {
       {isLoading && <p>Loading...</p>}
 
       {tab === 'users' && !isLoading && (
-        <div className="card">
-          <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 14 }}>
+        <div className={`card ${styles.tableWrap}`}>
+          <table className={styles.table}>
             <thead>
-              <tr style={{ textAlign: 'left', borderBottom: '1px solid var(--border)' }}>
-                <th style={{ padding: 8 }}>Name</th>
-                <th style={{ padding: 8 }}>Email</th>
-                <th style={{ padding: 8 }}>Role</th>
-                <th style={{ padding: 8 }}></th>
+              <tr>
+                <th>User</th>
+                <th>Email</th>
+                <th>Role</th>
+                <th></th>
               </tr>
             </thead>
             <tbody>
               {users.map((u) => (
-                <tr key={u._id} style={{ borderBottom: '1px solid #f1f1f4' }}>
-                  <td style={{ padding: 8 }}>{u.name}</td>
-                  <td style={{ padding: 8 }}>{u.email}</td>
-                  <td style={{ padding: 8 }}>{u.role}</td>
-                  <td style={{ padding: 8, display: 'flex', gap: 8 }}>
-                    <button className="btn secondary" onClick={() => toggleRole(u)}>
-                      {u.role === 'admin' ? 'Make User' : 'Make Admin'}
-                    </button>
-                    <button
-                      style={{ background: 'none', border: 'none', color: '#dc2626' }}
-                      onClick={() => deleteUser(u._id)}
+                <tr key={u._id}>
+                  <td>
+                    <div className={styles.userCell}>
+                      <div className={styles.avatar}>{initials(u.name)}</div>
+                      <span>{u.name}</span>
+                    </div>
+                  </td>
+                  <td>{u.email}</td>
+                  <td>
+                    <span
+                      className={`${styles.roleBadge} ${
+                        u.role === 'admin' ? styles.roleAdmin : styles.roleUser
+                      }`}
                     >
-                      <FiTrash2 />
-                    </button>
+                      {u.role}
+                    </span>
+                  </td>
+                  <td>
+                    <div className={styles.rowActions}>
+                      <button className={styles.iconBtn} onClick={() => toggleRole(u)}>
+                        {u.role === 'admin' ? 'Make User' : 'Make Admin'}
+                      </button>
+                      <button className={styles.dangerBtn} onClick={() => deleteUser(u._id)}>
+                        <FiTrash2 />
+                      </button>
+                    </div>
                   </td>
                 </tr>
               ))}
             </tbody>
           </table>
+          {users.length === 0 && <div className={styles.empty}>No users found.</div>}
         </div>
       )}
 
       {tab === 'questions' && !isLoading && (
-        <div style={{ display: 'grid', gap: 10 }}>
-          {questions.map((q) => (
-            <div key={q._id} className="card" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-              <div>
-                <div style={{ fontWeight: 600 }}>{q.title}</div>
-                <div style={{ fontSize: 12, color: 'var(--text-muted)' }}>{q.subject} · {q.difficulty} · {q.company}</div>
+        <div className={styles.grid}>
+          {questions.map((q) => {
+            const subjectColor = colorForLabel(q.subject);
+            const companyColor = colorForLabel(q.company || 'Others');
+            return (
+              <div key={q._id} className={`card ${styles.qCard}`}>
+                <div style={{ flex: 1, minWidth: 0 }}>
+                  <h3 className={styles.qTitle}>{q.title}</h3>
+                  <div className={styles.badgeRow}>
+                    {q.difficulty && (
+                      <span className={`${styles.badge} ${difficultyClass[q.difficulty] || ''}`}>
+                        {q.difficulty}
+                      </span>
+                    )}
+                    {q.subject && (
+                      <span
+                        className={styles.badge}
+                        style={{ background: subjectColor.bg, color: subjectColor.fg }}
+                      >
+                        {q.subject}
+                      </span>
+                    )}
+                    {q.company && (
+                      <span
+                        className={styles.badge}
+                        style={{ background: companyColor.bg, color: companyColor.fg }}
+                      >
+                        {q.company}
+                      </span>
+                    )}
+                  </div>
+                </div>
+                <button className={styles.deleteBtn} onClick={() => deleteQuestion(q._id)}>
+                  <FiTrash2 />
+                </button>
               </div>
-              <button
-                style={{ background: 'none', border: 'none', color: '#dc2626' }}
-                onClick={() => deleteQuestion(q._id)}
-              >
-                <FiTrash2 />
-              </button>
-            </div>
-          ))}
+            );
+          })}
+          {questions.length === 0 && <div className={`card ${styles.empty}`}>No questions found.</div>}
         </div>
       )}
     </div>

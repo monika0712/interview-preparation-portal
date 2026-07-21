@@ -14,7 +14,7 @@ import {
 import LogoMark from './LogoMark';
 import styles from './Sidebar.module.css';
 
-const links = [
+const userLinks = [
   { to: '/dashboard', label: 'Dashboard', icon: FiHome, end: true },
   { to: '/questions', label: 'Questions', icon: FiBookOpen },
   { to: '/subjects', label: 'Subjects', icon: FiLayers },
@@ -23,8 +23,15 @@ const links = [
   { to: '/profile', label: 'Profile', icon: FiUser },
 ];
 
+const adminLinks = [
+  { to: '/admin', label: 'Admin', icon: FiShield, end: true },
+];
+
 export default function Sidebar({ isOpen = false, onClose = () => {} }) {
   const { user } = useSelector((state) => state.auth);
+  const isAdmin = user?.role === 'admin';
+  const links = isAdmin ? adminLinks : userLinks;
+  const homePath = isAdmin ? '/admin' : '/dashboard';
 
   return (
     <div className={`${styles.sidebar} ${isOpen ? styles.sidebarOpen : ''}`}>
@@ -34,7 +41,7 @@ export default function Sidebar({ isOpen = false, onClose = () => {} }) {
         <span className={styles.sidebarLine} />
       </div>
 
-   <NavLink to="/dashboard" className={styles.logo} onClick={onClose}>
+   <NavLink to={homePath} className={styles.logo} onClick={onClose}>
   <div className={styles.logoBox}>
     <img
       src="/prepportal-logo.png"
@@ -55,17 +62,6 @@ export default function Sidebar({ isOpen = false, onClose = () => {} }) {
           <Icon className={styles.linkIcon} /> {label}
         </NavLink>
       ))}
-
-      {user?.role === 'admin' && (
-        <NavLink
-          to="/admin"
-          onClick={onClose}
-          style={{ animationDelay: `${0.05 * links.length}s` }}
-          className={({ isActive }) => `${styles.link} ${isActive ? styles.linkActive : ''}`}
-        >
-          <FiShield className={styles.linkIcon} /> Admin
-        </NavLink>
-      )}
 
       <div className={styles.spacer} />
 
