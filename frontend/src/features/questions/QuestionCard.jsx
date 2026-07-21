@@ -90,8 +90,8 @@ export default function QuestionCard({ question }) {
           className={`${styles.iconBtn} ${question.solvedByMe ? styles.solvedActive : ''}`}
           onClick={() => dispatch(toggleSolved(question._id))}
         >
-          <FiCheckCircle /> {question.solvedByMe ? 'Solved' : 'Mark Solved'}
-        </button>
+<FiCheckCircle />
+{question.solvedByMe ? 'Reviewed' : 'Mark as Reviewed'}        </button>
         <button
           className={`${styles.iconBtn} ${isBookmarked ? styles.bookmarkActive : ''}`}
           onClick={() => dispatch(toggleBookmark(question))}

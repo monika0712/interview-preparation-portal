@@ -59,7 +59,7 @@ export default function Dashboard() {
 
               <p className={styles.heroSubtitle}>
                 {data.solvedCount > 0
-                  ? `You've solved ${data.solvedCount} questions so far.`
+                  ? `You've reviewed ${data.solvedCount} questions so far.`
                   : "Start your learning journey today."}
               </p>
 
@@ -96,7 +96,7 @@ export default function Dashboard() {
               icon={<FiCheckCircle />}
               iconBg="#fef3c7"
               iconColor="#d97706"
-              label="Solved Questions"
+              label="Questions Reviewed"
               value={data.solvedCount}
             />
             <StatCard
@@ -177,12 +177,11 @@ export default function Dashboard() {
                     </div>
 
                     <div className={styles.emptyText}>
-                      Start solving questions to see your progress.
-                    </div>
+Start reviewing questions to see your progress.                    
+</div>
 
                     <div className={styles.emptyAction}>
-                      Solve Questions →
-                    </div>
+Review Questions →                    </div>
                   </div>
                 </Link>
               )}
@@ -229,8 +228,7 @@ export default function Dashboard() {
                       </div>
 
                       <div className={styles.donutLabel}>
-                        Solved
-                      </div>
+Reviewed                      </div>
                     </div>
                   </div>
 
@@ -240,8 +238,7 @@ export default function Dashboard() {
                         className={styles.legendDot}
                         style={{ background: "#6d5bf0" }}
                       />
-                      Solved ({data.solvedCount})
-                    </div>
+Reviewed ({data.solvedCount})                    </div>
 
                     <div className={styles.legendItem}>
                       <span
@@ -263,16 +260,14 @@ export default function Dashboard() {
                     <div className={styles.emptyIcon}>🎯</div>
 
                     <div className={styles.emptyTitle}>
-                      Start Solving Questions
-                    </div>
+Start Reviewing Questions                    </div>
 
                     <div className={styles.emptyText}>
                       Your progress will appear here.
                     </div>
 
                     <div className={styles.emptyAction}>
-                      Solve Questions →
-                    </div>
+Review Questions →                    </div>
                   </div>
                 </Link>
               )}
@@ -322,8 +317,7 @@ export default function Dashboard() {
                     No Activity Yet
                   </div>
                   <div className={styles.emptyText}>
-                    Solve questions or take a mock test to generate activity.
-                  </div>
+Review questions or take a mock test to generate activity.                  </div>
                 </div>
               )}
               {data.recentActivity.map((item, idx) => (
