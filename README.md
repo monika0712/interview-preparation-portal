@@ -100,67 +100,53 @@ Built solo as a full-stack MERN project, covering the entire flow from JWT authe
 
 ## 📸 Screenshots
 
-<div align="center">
+### 🏠 Landing Page
 
-<img src="screenshots/dashboard.png" alt="Prep Portal dashboard" width="100%" />
-<p><i>Dashboard — live totals, per-subject progress, difficulty breakdown, and recent activity</i></p>
+<p align="center"><img src="screenshots/landing.png" alt="Landing page" width="100%" /></p>
 
-</div>
+### 📊 Dashboard
+
+<p align="center"><img src="screenshots/dashboard.png" alt="Prep Portal dashboard" width="100%" /></p>
+<p align="center"><i>Live totals, per-subject progress, difficulty breakdown, and recent activity</i></p>
+
+### 🔐 Login & Register
 
 <table>
 <tr>
-<td align="center" width="50%">
-<details>
-<summary><b>🏠 Landing Page</b></summary>
-<br>
-<img src="screenshots/landing.png" alt="Landing page" width="100%" />
-</details>
-</td>
-<td align="center" width="50%">
-<details>
-<summary><b>🔐 Login & Register</b></summary>
-<br>
-<img src="screenshots/login.png" alt="Login page" width="100%" />
-<br/><br/>
-<img src="screenshots/register.png" alt="Register page" width="100%" />
-</details>
-</td>
+<td align="center" width="50%"><img src="screenshots/login.png" alt="Login page" width="100%" /><br/><sub><b>Login</b></sub></td>
+<td align="center" width="50%"><img src="screenshots/register.png" alt="Register page" width="100%" /><br/><sub><b>Register</b></sub></td>
 </tr>
+</table>
+
+### 📚 Subjects & 📝 Question Bank
+
+<table>
 <tr>
-<td align="center" width="50%">
-<details>
-<summary><b>📚 Subjects (12, 1,151 questions total)</b></summary>
-<br>
-<img src="screenshots/subjects.png" alt="Subjects grid" width="100%" />
-</details>
-</td>
-<td align="center" width="50%">
-<details>
-<summary><b>📝 Question Bank</b></summary>
-<br>
-<img src="screenshots/questions.png" alt="Question bank" width="100%" />
-</details>
-</td>
+<td align="center" width="50%"><img src="screenshots/subjects.png" alt="Subjects grid" width="100%" /><br/><sub><b>Subjects (12, 1,151 questions total)</b></sub></td>
+<td align="center" width="50%"><img src="screenshots/questions.png" alt="Question bank" width="100%" /><br/><sub><b>Question Bank</b></sub></td>
 </tr>
+</table>
+
+### 🧪 Mock Test — Setup → Live Exam → Server-Graded Result
+
+<table>
 <tr>
-<td align="center" width="50%">
-<details>
-<summary><b>🧪 Mock Test — Setup, Live Exam & Server-Graded Result</b></summary>
-<br>
-<img src="screenshots/mocktest-start.png" alt="Mock test setup" width="100%" />
-<br/><br/>
-<img src="screenshots/mocktest-live.png" alt="Mock test in progress" width="100%" />
-<br/><br/>
-<img src="screenshots/mocktest-result.png" alt="Mock test result and paper review" width="100%" />
-</details>
-</td>
-<td align="center" width="50%">
-<details>
-<summary><b>🔖 Bookmarks</b></summary>
-<br>
-<img src="screenshots/bookmarks.png" alt="Bookmarked questions" width="100%" />
-</details>
-</td>
+<td align="center" width="33%"><img src="screenshots/mocktest-start.png" alt="Mock test setup" width="100%" /><br/><sub><b>Setup</b></sub></td>
+<td align="center" width="33%"><img src="screenshots/mocktest-live.png" alt="Mock test in progress" width="100%" /><br/><sub><b>Live Exam</b></sub></td>
+<td align="center" width="33%"><img src="screenshots/mocktest-result.png" alt="Mock test result and paper review" width="100%" /><br/><sub><b>Result & Paper Review</b></sub></td>
+</tr>
+</table>
+
+### 🔖 Bookmarks
+
+<p align="center"><img src="screenshots/bookmarks.png" alt="Bookmarked questions" width="100%" /></p>
+
+### 🛡️ Admin Panel
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="screenshots/admin-users.png" alt="Admin - manage users" width="100%" /><br/><sub><b>Manage Users</b></sub></td>
+<td align="center" width="50%"><img src="screenshots/admin-questions.png" alt="Admin - manage questions" width="100%" /><br/><sub><b>Manage Questions</b></sub></td>
 </tr>
 </table>
 
@@ -191,7 +177,7 @@ Built solo as a full-stack MERN project, covering the entire flow from JWT authe
 ### 📚 Question Bank
 - Search, filter by subject / difficulty / company
 - Bookmark tricky questions, mark them reviewed
-- 12 subjects, 10 tagged companies (TCS, Infosys, Accenture, Capgemini, Cognizant, Wipro, IBM, Tech Mahindra, Persistent, Others)
+- 12 subjects · 10 tagged companies
 
 </td>
 <td width="50%" valign="top">
@@ -204,7 +190,7 @@ Built solo as a full-stack MERN project, covering the entire flow from JWT authe
 
 ### 👤 Profile & Admin
 - Personal profile: bio, skills, institute, experience
-- Admin panel: manage users & moderate questions
+- Admin panel: manage users (promote / demote / remove) and moderate questions
 
 ### ⚡ Built for Zero Cost
 - No paid APIs, no email service, no license fees
@@ -218,7 +204,28 @@ Built solo as a full-stack MERN project, covering the entire flow from JWT authe
 
 <div align="center">
 
+**🏢 Companies tagged on questions**
+
+![TCS](https://img.shields.io/badge/-TCS-0057B8?style=flat-square&logoColor=white)
+![Infosys](https://img.shields.io/badge/-Infosys-007CC3?style=flat-square&logoColor=white)
+![Accenture](https://img.shields.io/badge/-Accenture-A100FF?style=flat-square&logoColor=white)
+![Capgemini](https://img.shields.io/badge/-Capgemini-0070AD?style=flat-square&logoColor=white)
+![Cognizant](https://img.shields.io/badge/-Cognizant-1A4CA1?style=flat-square&logoColor=white)
+![Wipro](https://img.shields.io/badge/-Wipro-341B58?style=flat-square&logoColor=white)
+![IBM](https://img.shields.io/badge/-IBM-052FAD?style=flat-square&logoColor=white)
+![Tech Mahindra](https://img.shields.io/badge/-Tech%20Mahindra-E31E24?style=flat-square&logoColor=white)
+![Persistent](https://img.shields.io/badge/-Persistent-6E2585?style=flat-square&logoColor=white)
+![Others](https://img.shields.io/badge/-Others-6c757d?style=flat-square&logoColor=white)
+
+</div>
+
+<br/>
+
+<div align="center">
+
 **📚 Question distribution across all 12 subjects (1,151 total)**
+
+</div>
 
 | Subject | Questions | Subject | Questions | Subject | Questions |
 |:---|---:|:---|---:|:---|---:|
@@ -226,8 +233,6 @@ Built solo as a full-stack MERN project, covering the entire flow from JWT authe
 | 🎨 CSS | 123 | 🅱️ Bootstrap | 115 | 🚂 Express.js | 98 |
 | 🍃 MongoDB | 97 | 🟢 Node.js | 86 | 🅰️ Angular | 71 |
 | ⚛️ React | 57 | 🗄️ SQL | 52 | 🍃 Spring Boot | 25 |
-
-</div>
 
 <br/>
 
@@ -407,9 +412,7 @@ The app runs at `http://localhost:5173`.
 
 Or register your own account at `/register` — you'll still see all seeded questions, but your personal reviewed/bookmark counts start at zero.
 
-<details>
-<summary><b>🔧 Promote your own account to admin</b></summary>
-<br>
+### 🔧 Promote your own account to admin (optional)
 
 Run in `mongosh`:
 ```js
@@ -417,8 +420,6 @@ use interview_prep
 db.users.updateOne({ email: "you@example.com" }, { $set: { role: "admin" } })
 ```
 Log out and back in — you'll see the **Admin** link in the sidebar.
-
-</details>
 
 <div align="right">
 
@@ -430,22 +431,16 @@ Log out and back in — you'll see the **Admin** link in the sidebar.
 
 ## 📡 API Reference
 
-<details open>
-<summary><b>🔐 Auth</b></summary>
-<br>
+### 🔐 Auth
 
 | Method | Endpoint | Description |
 |:---|:---|:---|
-| ![GET](https://img.shields.io/badge/POST-49CC90?style=flat-square) | `/api/auth/register` | Create account |
+| ![POST](https://img.shields.io/badge/POST-49CC90?style=flat-square) | `/api/auth/register` | Create account |
 | ![POST](https://img.shields.io/badge/POST-49CC90?style=flat-square) | `/api/auth/login` | Log in, returns JWT |
 | ![POST](https://img.shields.io/badge/POST-49CC90?style=flat-square) | `/api/auth/forgot-password/question` | Get security question |
 | ![POST](https://img.shields.io/badge/POST-49CC90?style=flat-square) | `/api/auth/forgot-password/reset` | Reset password |
 
-</details>
-
-<details>
-<summary><b>📚 Questions & Bookmarks</b></summary>
-<br>
+### 📚 Questions & Bookmarks
 
 | Method | Endpoint | Description |
 |:---|:---|:---|
@@ -457,11 +452,7 @@ Log out and back in — you'll see the **Admin** link in the sidebar.
 | ![GET/POST](https://img.shields.io/badge/GET%2FPOST-9012FE?style=flat-square) | `/api/bookmarks` | List / toggle bookmarks |
 | ![GET](https://img.shields.io/badge/GET-61AFFE?style=flat-square) | `/api/subjects` | List subjects |
 
-</details>
-
-<details>
-<summary><b>📝 Mock Test & Dashboard</b></summary>
-<br>
+### 📝 Mock Test & Dashboard
 
 | Method | Endpoint | Description |
 |:---|:---|:---|
@@ -469,18 +460,15 @@ Log out and back in — you'll see the **Admin** link in the sidebar.
 | ![POST](https://img.shields.io/badge/POST-49CC90?style=flat-square) | `/api/mocktest/submit` | Submit test result (server-graded) |
 | ![GET](https://img.shields.io/badge/GET-61AFFE?style=flat-square) | `/api/dashboard` | Dashboard stats |
 
-</details>
-
-<details>
-<summary><b>👤 Profile & Admin</b></summary>
-<br>
+### 👤 Profile & Admin
 
 | Method | Endpoint | Description |
 |:---|:---|:---|
 | ![GET/PUT](https://img.shields.io/badge/GET%2FPUT-9012FE?style=flat-square) | `/api/profile` | View / update profile |
-| ![GET/DELETE/PUT](https://img.shields.io/badge/GET%2FDELETE%2FPUT-9012FE?style=flat-square) | `/api/admin/*` | Admin-only user & question management |
-
-</details>
+| ![GET](https://img.shields.io/badge/GET-61AFFE?style=flat-square) | `/api/admin/users` | List all users |
+| ![PUT](https://img.shields.io/badge/PUT-FCA130?style=flat-square) | `/api/admin/users/:id/role` | Promote / demote a user |
+| ![DELETE](https://img.shields.io/badge/DELETE-F93E3E?style=flat-square) | `/api/admin/users/:id` | Remove a user |
+| ![DELETE](https://img.shields.io/badge/DELETE-F93E3E?style=flat-square) | `/api/admin/questions/:id` | Remove a question |
 
 <div align="right">
 
@@ -549,12 +537,12 @@ Log out and back in — you'll see the **Admin** link in the sidebar.
 
 ## 🗺️ Roadmap
 
-| Status | Item |
-|:---:|:---|
-| ⬜ | Pagination for the 1,151-question list |
-| ⬜ | Recharts-powered analytics on the progress tracker |
-| ⬜ | Profile photo upload (Cloudinary free tier) |
-| ⬜ | Per-question discussion threads |
+| Item | Status |
+|:---|:---:|
+| Pagination for the 1,151-question list | ![Planned](https://img.shields.io/badge/-Planned-lightgrey?style=flat-square) |
+| Recharts-powered analytics on the progress tracker | ![Planned](https://img.shields.io/badge/-Planned-lightgrey?style=flat-square) |
+| Profile photo upload (Cloudinary free tier) | ![Planned](https://img.shields.io/badge/-Planned-lightgrey?style=flat-square) |
+| Per-question discussion threads | ![Planned](https://img.shields.io/badge/-Planned-lightgrey?style=flat-square) |
 
 <div align="right">
 
@@ -568,13 +556,13 @@ Log out and back in — you'll see the **Admin** link in the sidebar.
 
 Contributions, issues, and feature requests are welcome!
 
-<table>
-<tr><td>1️⃣</td><td>Fork the project</td></tr>
-<tr><td>2️⃣</td><td>Create your feature branch — <code>git checkout -b feature/amazing-feature</code></td></tr>
-<tr><td>3️⃣</td><td>Commit your changes — <code>git commit -m 'Add amazing feature'</code></td></tr>
-<tr><td>4️⃣</td><td>Push to the branch — <code>git push origin feature/amazing-feature</code></td></tr>
-<tr><td>5️⃣</td><td>Open a Pull Request</td></tr>
-</table>
+| Step | Action |
+|:---:|:---|
+| 1️⃣ | Fork the project |
+| 2️⃣ | Create your feature branch — `git checkout -b feature/amazing-feature` |
+| 3️⃣ | Commit your changes — `git commit -m 'Add amazing feature'` |
+| 4️⃣ | Push to the branch — `git push origin feature/amazing-feature` |
+| 5️⃣ | Open a Pull Request |
 
 <div align="right">
 
