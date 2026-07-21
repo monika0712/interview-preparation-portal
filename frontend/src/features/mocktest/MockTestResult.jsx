@@ -30,7 +30,7 @@ export default function MockTestResult({ result }) {
           </div>
         </div>
 
-        <button className="btn" onClick={() => dispatch(resetTest())}>Take Another Test</button>
+        <button className="btn" onClick={() => dispatch(resetTest())}>Back to MockTest Page</button>
       </div>
 
       <h2 style={{ marginBottom: 14 }}>Full Paper Review</h2>
