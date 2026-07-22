@@ -104,6 +104,17 @@ Built solo as a full-stack **MERN** project, covering the entire flow from *JWT 
 
 <p align="center"><img src="screenshots/landing.png" alt="Landing page" width="100%" /></p>
 
+### 🔐 Login & Register
+
+<table width="100%">
+<tr>
+<td align="center" width="50%"><img src="screenshots/login.png" alt="Login page" width="100%" /><br/><sub><b>Login</b></sub></td>
+<td align="center" width="50%"><img src="screenshots/register.png" alt="Register page" width="100%" /><br/><sub><b>Register</b></sub></td>
+</tr>
+</table>
+
+<p align="center"><i>Sign in with an existing account, or register a new one in seconds — no email verification needed.</i></p>
+
 ### 📊 Dashboard
 
 <table width="100%">
@@ -114,15 +125,6 @@ Built solo as a full-stack **MERN** project, covering the entire flow from *JWT 
 </table>
 
 <p align="center"><i>Live totals, per-subject progress, difficulty breakdown, and recent activity — all on one screen, no clicking required.</i></p>
-
-### 🔐 Login & Register
-
-<table width="100%">
-<tr>
-<td align="center" width="50%"><img src="screenshots/login.png" alt="Login page" width="100%" /><br/><sub><b>Login</b></sub></td>
-<td align="center" width="50%"><img src="screenshots/register.png" alt="Register page" width="100%" /><br/><sub><b>Register</b></sub></td>
-</tr>
-</table>
 
 ### 📚 Subjects & 📝 Question Bank
 
@@ -166,6 +168,11 @@ Built solo as a full-stack **MERN** project, covering the entire flow from *JWT 
 </tr>
 </table>
 
+### 👤 Profile
+
+<p align="center"><img src="screenshots/profile.png" alt="User profile page" width="100%" /></p>
+<p align="center"><i>Bio, skills, institute, and experience — all editable inline, no separate settings page.</i></p>
+
 <div align="right">
 
 [⬆ back to top](#-table-of-contents)
@@ -180,37 +187,49 @@ Built solo as a full-stack **MERN** project, covering the entire flow from *JWT 
 <tr>
 <td width="50%" valign="top">
 
-### 🔐 Authentication & Accounts
-- *JWT-based* register / login / logout
-- **Forgot-password** via a security question — no email service needed
-- **Role-based access** (`user` / `admin`)
+#### 🔐 Authentication & Accounts <img src="https://img.shields.io/badge/-3-8E5BFF?style=flat-square"/>
+| | |
+|:---|:---|
+| ✅ | *JWT-based* register / login / logout |
+| ✅ | **Forgot-password** via a security question — no email service needed |
+| ✅ | **Role-based access** (`user` / `admin`) |
 
-### 📊 Dashboard
-- Live totals: **1,151 questions**, reviewed count, bookmarks, **12 subjects**
-- Progress-by-subject chart and an overall completion ring
-- Difficulty spread and a recent-activity feed
+#### 📊 Dashboard <img src="https://img.shields.io/badge/-3-8E5BFF?style=flat-square"/>
+| | |
+|:---|:---|
+| ✅ | Live totals: **1,151 questions**, reviewed count, bookmarks, **12 subjects** |
+| ✅ | Progress-by-subject chart and an overall completion ring |
+| ✅ | Difficulty spread and a recent-activity feed |
 
-### 📚 Question Bank
-- Search, filter by *subject* / *difficulty* / *company*
-- Bookmark tricky questions, mark them reviewed
-- **12 subjects** · **10 tagged companies**
+#### 📚 Question Bank <img src="https://img.shields.io/badge/-3-8E5BFF?style=flat-square"/>
+| | |
+|:---|:---|
+| ✅ | Search, filter by *subject* / *difficulty* / *company* |
+| ✅ | Bookmark tricky questions, mark them reviewed |
+| ✅ | **12 subjects** · **10 tagged companies** |
 
 </td>
 <td width="50%" valign="top">
 
-### 📝 Mock Tests
-- Pick *subject*, *question count* & *duration*
-- Real MCQ exam, **graded server-side**
-- Full paper review: your answer vs. correct answer, per question
-- Complete test history with score, subject, and duration logged
+#### 📝 Mock Tests <img src="https://img.shields.io/badge/-4-6D5BF0?style=flat-square"/>
+| | |
+|:---|:---|
+| ✅ | Pick *subject*, *question count* & *duration* |
+| ✅ | Real MCQ exam, **graded server-side** |
+| ✅ | Full paper review: your answer vs. correct answer, per question |
+| ✅ | Complete test history with score, subject, and duration logged |
 
-### 👤 Profile & Admin
-- Personal profile: *bio*, *skills*, *institute*, *experience*
-- **Admin panel**: manage users (promote / demote / remove) and moderate questions
+#### 👤 Profile & Admin <img src="https://img.shields.io/badge/-2-6D5BF0?style=flat-square"/>
+| | |
+|:---|:---|
+| ✅ | Personal profile: *bio*, *skills*, *institute*, *experience* |
+| ✅ | **Admin panel**: manage users (promote / demote / remove) and moderate questions |
 
-### ⚡ Built for Zero Cost
-- No paid APIs, no email service, no license fees
-- Runs entirely on **free tiers**
+#### ⚡ Built for Zero Cost <img src="https://img.shields.io/badge/-2-6D5BF0?style=flat-square"/>
+| | |
+|:---|:---|
+| ✅ | No paid APIs, no email service, no license fees |
+| ✅ | Runs entirely on **free tiers** |
 
 </td>
 </tr>
@@ -222,16 +241,22 @@ Built solo as a full-stack **MERN** project, covering the entire flow from *JWT 
 
 **🏢 Companies tagged on questions**
 
-![TCS](https://img.shields.io/badge/-TCS-0057B8?style=flat-square&logoColor=white)
-![Infosys](https://img.shields.io/badge/-Infosys-007CC3?style=flat-square&logoColor=white)
-![Accenture](https://img.shields.io/badge/-Accenture-A100FF?style=flat-square&logoColor=white)
-![Capgemini](https://img.shields.io/badge/-Capgemini-0070AD?style=flat-square&logoColor=white)
-![Cognizant](https://img.shields.io/badge/-Cognizant-1A4CA1?style=flat-square&logoColor=white)
-![Wipro](https://img.shields.io/badge/-Wipro-341B58?style=flat-square&logoColor=white)
-![IBM](https://img.shields.io/badge/-IBM-052FAD?style=flat-square&logoColor=white)
-![Tech Mahindra](https://img.shields.io/badge/-Tech%20Mahindra-E31E24?style=flat-square&logoColor=white)
-![Persistent](https://img.shields.io/badge/-Persistent-6E2585?style=flat-square&logoColor=white)
-![Others](https://img.shields.io/badge/-Others-6c757d?style=flat-square&logoColor=white)
+<table width="95%">
+<tr>
+<td align="center" width="20%"><img src="https://img.shields.io/badge/-TCS-0057B8?style=for-the-badge&logoColor=white"/></td>
+<td align="center" width="20%"><img src="https://img.shields.io/badge/-Infosys-007CC3?style=for-the-badge&logoColor=white"/></td>
+<td align="center" width="20%"><img src="https://img.shields.io/badge/-Accenture-A100FF?style=for-the-badge&logoColor=white"/></td>
+<td align="center" width="20%"><img src="https://img.shields.io/badge/-Capgemini-0070AD?style=for-the-badge&logoColor=white"/></td>
+<td align="center" width="20%"><img src="https://img.shields.io/badge/-Cognizant-1A4CA1?style=for-the-badge&logoColor=white"/></td>
+</tr>
+<tr>
+<td align="center"><img src="https://img.shields.io/badge/-Wipro-341B58?style=for-the-badge&logoColor=white"/></td>
+<td align="center"><img src="https://img.shields.io/badge/-IBM-052FAD?style=for-the-badge&logoColor=white"/></td>
+<td align="center"><img src="https://img.shields.io/badge/-Tech%20Mahindra-E31E24?style=for-the-badge&logoColor=white"/></td>
+<td align="center"><img src="https://img.shields.io/badge/-Persistent-6E2585?style=for-the-badge&logoColor=white"/></td>
+<td align="center"><img src="https://img.shields.io/badge/-Others-6c757d?style=for-the-badge&logoColor=white"/></td>
+</tr>
+</table>
 
 </div>
 
@@ -257,10 +282,11 @@ Built solo as a full-stack **MERN** project, covering the entire flow from *JWT 
 
 **🎯 Difficulty spread**
 
-<table width="70%">
-<tr><td width="25%">🟢 <b>Easy</b></td><td width="75%"><img src="https://progress-bar.dev/59/?title=676%20questions&width=350&color=2ecc71" /></td></tr>
-<tr><td>🟡 <b>Medium</b></td><td><img src="https://progress-bar.dev/36/?title=417%20questions&width=350&color=f1c40f" /></td></tr>
-<tr><td>🔴 <b>Hard</b></td><td><img src="https://progress-bar.dev/5/?title=58%20questions&width=350&color=e74c3c" /></td></tr>
+<table width="80%">
+<tr><th align="left" width="15%">Level</th><th align="left" width="65%">Distribution</th><th align="right" width="20%">Count</th></tr>
+<tr><td>🟢 <b>Easy</b></td><td><code>████████████████████████░░░░░░░░░░░░░░░░</code> 59%</td><td align="right"><b>676</b></td></tr>
+<tr><td>🟡 <b>Medium</b></td><td><code>███████████████░░░░░░░░░░░░░░░░░░░░░░░░░</code> 36%</td><td align="right"><b>417</b></td></tr>
+<tr><td>🔴 <b>Hard</b></td><td><code>██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</code> 5%</td><td align="right"><b>58</b></td></tr>
 </table>
 
 </div>
