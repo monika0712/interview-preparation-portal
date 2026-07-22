@@ -47,38 +47,17 @@
 
 ## 📖 Table of Contents
 
-<table width="100%">
-<tr>
-<td valign="top" width="33%">
-
 **🧭 Getting to know it**
-- [📌 Overview](#-overview)
-- [📸 Screenshots](#-screenshots)
-- [✨ Features](#-features)
-- [🔄 How It Works](#-how-it-works)
 
-</td>
-<td valign="top" width="33%">
+&nbsp;&nbsp;📌 [Overview](#-overview) &nbsp;·&nbsp; 📸 [Screenshots](#-screenshots) &nbsp;·&nbsp; ✨ [Features](#-features) &nbsp;·&nbsp; 🔄 [How It Works](#-how-it-works)
 
 **🛠️ Building it**
-- [🧰 Tech Stack](#-tech-stack)
-- [📁 Project Structure](#-project-structure)
-- [🚀 Getting Started](#-getting-started)
-- [📡 API Reference](#-api-reference)
 
-</td>
-<td valign="top" width="33%">
+&nbsp;&nbsp;🧰 [Tech Stack](#-tech-stack) &nbsp;·&nbsp; 📁 [Project Structure](#-project-structure) &nbsp;·&nbsp; 🚀 [Getting Started](#-getting-started) &nbsp;·&nbsp; 📡 [API Reference](#-api-reference)
 
 **🌍 Beyond the code**
-- [☁️ Deployment](#️-deployment-all-free-tiers)
-- [🛠 Skills Demonstrated](#-skills-demonstrated)
-- [🗺️ Roadmap](#️-roadmap)
-- [🤝 Contributing](#-contributing)
-- [📬 Contact](#-contact)
 
-</td>
-</tr>
-</table>
+&nbsp;&nbsp;☁️ [Deployment](#️-deployment-all-free-tiers) &nbsp;·&nbsp; 🛠 [Skills Demonstrated](#-skills-demonstrated) &nbsp;·&nbsp; 🗺️ [Roadmap](#️-roadmap) &nbsp;·&nbsp; 🤝 [Contributing](#-contributing) &nbsp;·&nbsp; 📬 [Contact](#-contact)
 
 ---
 
