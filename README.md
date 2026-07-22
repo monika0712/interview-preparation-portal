@@ -159,6 +159,11 @@ Built solo as a full-stack **MERN** project, covering the entire flow from *JWT 
 
 <p align="center"><img src="screenshots/bookmarks.png" alt="Bookmarked questions" width="100%" /></p>
 
+### 👤 Profile
+
+<p align="center"><img src="screenshots/profile.png" alt="User profile page" width="100%" /></p>
+<p align="center"><i>Bio, skills, institute, and experience — all editable inline, no separate settings page.</i></p>
+
 ### 🛡️ Admin Panel
 
 <table width="100%">
@@ -167,11 +172,6 @@ Built solo as a full-stack **MERN** project, covering the entire flow from *JWT 
 <td align="center" width="50%"><img src="screenshots/admin-questions.png" alt="Admin - manage questions" width="100%" /><br/><sub><b>Manage Questions</b> — moderate the 1,151-question bank</sub></td>
 </tr>
 </table>
-
-### 👤 Profile
-
-<p align="center"><img src="screenshots/profile.png" alt="User profile page" width="100%" /></p>
-<p align="center"><i>Bio, skills, institute, and experience — all editable inline, no separate settings page.</i></p>
 
 <div align="right">
 
@@ -184,55 +184,58 @@ Built solo as a full-stack **MERN** project, covering the entire flow from *JWT 
 ## ✨ Features
 
 <table width="100%">
-<tr>
-<td width="50%" valign="top">
+<tr><td>
 
 #### 🔐 Authentication & Accounts <img src="https://img.shields.io/badge/-3-8E5BFF?style=flat-square"/>
-| | |
-|:---|:---|
-| ✅ | *JWT-based* register / login / logout |
-| ✅ | **Forgot-password** via a security question — no email service needed |
-| ✅ | **Role-based access** (`user` / `admin`) |
+
+</td></tr>
+<tr><td>✅ &nbsp; <i>JWT-based</i> register / login / logout</td></tr>
+<tr><td>✅ &nbsp; <b>Forgot-password</b> via a security question — no email service needed</td></tr>
+<tr><td>✅ &nbsp; <b>Role-based access</b> (<code>user</code> / <code>admin</code>)</td></tr>
+
+<tr><td>
 
 #### 📊 Dashboard <img src="https://img.shields.io/badge/-3-8E5BFF?style=flat-square"/>
-| | |
-|:---|:---|
-| ✅ | Live totals: **1,151 questions**, reviewed count, bookmarks, **12 subjects** |
-| ✅ | Progress-by-subject chart and an overall completion ring |
-| ✅ | Difficulty spread and a recent-activity feed |
+
+</td></tr>
+<tr><td>✅ &nbsp; Live totals: <b>1,151 questions</b>, reviewed count, bookmarks, <b>12 subjects</b></td></tr>
+<tr><td>✅ &nbsp; Progress-by-subject chart and an overall completion ring</td></tr>
+<tr><td>✅ &nbsp; Difficulty spread and a recent-activity feed</td></tr>
+
+<tr><td>
 
 #### 📚 Question Bank <img src="https://img.shields.io/badge/-3-8E5BFF?style=flat-square"/>
-| | |
-|:---|:---|
-| ✅ | Search, filter by *subject* / *difficulty* / *company* |
-| ✅ | Bookmark tricky questions, mark them reviewed |
-| ✅ | **12 subjects** · **10 tagged companies** |
 
-</td>
-<td width="50%" valign="top">
+</td></tr>
+<tr><td>✅ &nbsp; Search, filter by <i>subject</i> / <i>difficulty</i> / <i>company</i></td></tr>
+<tr><td>✅ &nbsp; Bookmark tricky questions, mark them reviewed</td></tr>
+<tr><td>✅ &nbsp; <b>12 subjects</b> · <b>10 tagged companies</b></td></tr>
+
+<tr><td>
 
 #### 📝 Mock Tests <img src="https://img.shields.io/badge/-4-6D5BF0?style=flat-square"/>
-| | |
-|:---|:---|
-| ✅ | Pick *subject*, *question count* & *duration* |
-| ✅ | Real MCQ exam, **graded server-side** |
-| ✅ | Full paper review: your answer vs. correct answer, per question |
-| ✅ | Complete test history with score, subject, and duration logged |
+
+</td></tr>
+<tr><td>✅ &nbsp; Pick <i>subject</i>, <i>question count</i> & <i>duration</i></td></tr>
+<tr><td>✅ &nbsp; Real MCQ exam, <b>graded server-side</b></td></tr>
+<tr><td>✅ &nbsp; Full paper review: your answer vs. correct answer, per question</td></tr>
+<tr><td>✅ &nbsp; Complete test history with score, subject, and duration logged</td></tr>
+
+<tr><td>
 
 #### 👤 Profile & Admin <img src="https://img.shields.io/badge/-2-6D5BF0?style=flat-square"/>
-| | |
-|:---|:---|
-| ✅ | Personal profile: *bio*, *skills*, *institute*, *experience* |
-| ✅ | **Admin panel**: manage users (promote / demote / remove) and moderate questions |
+
+</td></tr>
+<tr><td>✅ &nbsp; Personal profile: <i>bio</i>, <i>skills</i>, <i>institute</i>, <i>experience</i></td></tr>
+<tr><td>✅ &nbsp; <b>Admin panel</b>: manage users (promote / demote / remove) and moderate questions</td></tr>
+
+<tr><td>
 
 #### ⚡ Built for Zero Cost <img src="https://img.shields.io/badge/-2-6D5BF0?style=flat-square"/>
-| | |
-|:---|:---|
-| ✅ | No paid APIs, no email service, no license fees |
-| ✅ | Runs entirely on **free tiers** |
 
-</td>
-</tr>
+</td></tr>
+<tr><td>✅ &nbsp; No paid APIs, no email service, no license fees</td></tr>
+<tr><td>✅ &nbsp; Runs entirely on <b>free tiers</b></td></tr>
 </table>
 
 <br/>
