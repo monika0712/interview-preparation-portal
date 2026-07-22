@@ -249,11 +249,50 @@ Built solo as a full-stack **MERN** project, covering the entire flow from *JWT 
 **📚 Question distribution across all 12 subjects — 1,151 total**
 
 <table width="90%">
-<tr><th align="left">Subject</th><th align="right">Questions</th><th align="left">Subject</th><th align="right">Questions</th><th align="left">Subject</th><th align="right">Questions</th></tr>
-<tr><td>🟨 <b>HTML</b></td><td align="right">154</td><td>☕ <b>Java</b></td><td align="right">141</td><td>💛 <b>JavaScript</b></td><td align="right">132</td></tr>
-<tr><td>🎨 <b>CSS</b></td><td align="right">123</td><td>🅱️ <b>Bootstrap</b></td><td align="right">115</td><td>🚂 <b>Express.js</b></td><td align="right">98</td></tr>
-<tr><td>🍃 <b>MongoDB</b></td><td align="right">97</td><td>🟢 <b>Node.js</b></td><td align="right">86</td><td>🅰️ <b>Angular</b></td><td align="right">71</td></tr>
-<tr><td>⚛️ <b>React</b></td><td align="right">57</td><td>🗄️ <b>SQL</b></td><td align="right">52</td><td>🍃 <b>Spring Boot</b></td><td align="right">25</td></tr>
+<tr>
+<th align="left">Subject</th>
+<th align="right">Questions</th>
+<th align="left">Subject</th>
+<th align="right">Questions</th>
+<th align="left">Subject</th>
+<th align="right">Questions</th>
+</tr>
+
+<tr>
+<td>🌐 <b>HTML</b></td>
+<td align="right">154</td>
+<td>☕ <b>Java</b></td>
+<td align="right">141</td>
+<td>📜 <b>JavaScript</b></td>
+<td align="right">132</td>
+</tr>
+
+<tr>
+<td>🎨 <b>CSS</b></td>
+<td align="right">123</td>
+<td>🅱️ <b>Bootstrap</b></td>
+<td align="right">115</td>
+<td>🚂 <b>Express.js</b></td>
+<td align="right">98</td>
+</tr>
+
+<tr>
+<td>🍃 <b>MongoDB</b></td>
+<td align="right">97</td>
+<td>🟢 <b>Node.js</b></td>
+<td align="right">86</td>
+<td>🅰️ <b>Angular</b></td>
+<td align="right">71</td>
+</tr>
+
+<tr>
+<td>⚛️ <b>React</b></td>
+<td align="right">57</td>
+<td>🗄️ <b>SQL</b></td>
+<td align="right">52</td>
+<td>🍃 <b>Spring Boot</b></td>
+<td align="right">25</td>
+</tr>
 </table>
 
 </div>
